@@ -48,15 +48,15 @@ O primeiro episódio aborda a transformação do desenvolvimento de interfaces, 
 5. **Edição:** montagem das falas, trilha, vinheta, ajustes de volume e exportação do episódio.
 
 ## Prompts utilizados
-- [Prompts de roteiro e revisão — ChatGPT](./src/prompts/chatgpt.md)
-- [Prompt para capa — Midjourney ou ferramenta equivalente](./src/prompts/midjourney.md)
+- [Prompts de roteiro e revisão - ChatGPT](./src/prompts/chatgpt.md)
+- [Prompt para capa - Midjourney ou ferramenta equivalente](./src/prompts/midjourney.md)
 - [Roteiro completo do episódio 01](./src/prompts/roteiro.md)
 
 ## Tecnologias e ferramentas
-- [ChatGPT](https://chatgpt.com/) — conceito, roteiro e revisão.
-- [ElevenLabs](https://elevenlabs.io/) — opção para geração das vozes.
-- [CapCut](https://www.capcut.com/) — opção para edição de áudio.
-- [Midjourney](https://www.midjourney.com/) — opção para criação da arte.
+- [ChatGPT](https://chatgpt.com/) - conceito, roteiro e revisão.
+- [ElevenLabs](https://elevenlabs.io/) - opção para geração das vozes.
+- [CapCut](https://www.capcut.com/) - opção para edição de áudio.
+- [Midjourney](https://www.midjourney.com/) - opção para criação da arte.
 
 As ferramentas listadas representam o fluxo planejado; a versão final do projeto deve registrar apenas aquelas efetivamente utilizadas na produção.
 
