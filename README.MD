@@ -69,5 +69,4 @@ As ferramentas listadas representam o fluxo planejado; a versão final do projet
 - [ ] Edição e exportação do podcast.
 - [ ] Inclusão do áudio final em `output/`.
 
-## Créditos
-Projeto desenvolvido por [Eric Ikeda](https://github.com/EricIkeda1) como parte de um desafio educacional da DIO.
+
