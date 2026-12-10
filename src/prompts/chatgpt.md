@@ -1,4 +1,4 @@
-# Prompts — ChatGPT
+# Prompts - ChatGPT
 
 ## 1. Conceito e identidade do podcast
 
