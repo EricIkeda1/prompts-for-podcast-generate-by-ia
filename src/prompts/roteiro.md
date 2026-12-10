@@ -1,5 +1,5 @@
 # Frontend em Evolução
-## Episódio 01 — O futuro do Frontend e a evolução do React
+## Episódio 01 - O futuro do Frontend e a evolução do React
 
 **Formato:** conversa entre dois apresentadores  
 **Idioma:** português brasileiro  
@@ -10,15 +10,15 @@
 
 ---
 
-## Cena 1 — Abertura
+## Cena 1 - Abertura
 
-**[VINHETA — trilha eletrônica tecnológica, moderna e discreta]**
+**[VINHETA - trilha eletrônica tecnológica, moderna e discreta]**
 
 **ALEX:** Olá! Está começando o Frontend em Evolução, o podcast que explora tecnologias, tendências e transformações do desenvolvimento web. Eu sou Alex e hoje vamos conversar sobre o futuro do Frontend e a evolução do React!
 
 **MAYA:** Oi, pessoal! Esse é um tema muito interessante porque desenvolver interfaces mudou bastante. Hoje, além de HTML, CSS e JavaScript, precisamos pensar em arquitetura, experiência do usuário, acessibilidade e desempenho.
 
-## Cena 2 — Como o Frontend evoluiu
+## Cena 2 - Como o Frontend evoluiu
 
 **ALEX:** Maya, como chegamos ao Frontend que conhecemos hoje?
 
@@ -32,7 +32,7 @@
 
 **MAYA:** Sim. Hoje também envolve estado, integração com APIs, acessibilidade, segurança, testes e performance. A interface é só uma parte de uma aplicação bem construída.
 
-## Cena 3 — A evolução do React
+## Cena 3 - A evolução do React
 
 **ALEX:** E quando falamos de Frontend moderno, é difícil não falar de React. O que mantém essa biblioteca tão relevante?
 
@@ -50,7 +50,7 @@
 
 **MAYA:** Perfeito! Frameworks podem adicionar convenções e recursos de roteamento, renderização e acesso a dados. Entender essa diferença evita confusão na hora de escolher uma tecnologia.
 
-## Cena 4 — Inteligência artificial no Frontend
+## Cena 4 - Inteligência artificial no Frontend
 
 **ALEX:** Agora vamos falar de inteligência artificial. Como ela está mudando o trabalho de quem desenvolve Frontend?
 
@@ -64,7 +64,7 @@
 
 **MAYA:** Com certeza. A produtividade melhora quando a pessoa combina conhecimento técnico com boas perguntas e revisão cuidadosa.
 
-## Cena 5 — O que esperar do futuro?
+## Cena 5 - O que esperar do futuro?
 
 **ALEX:** Para quem quer trabalhar com Frontend, quais fundamentos continuam importantes?
 
@@ -76,7 +76,7 @@
 
 **ALEX:** Gostei. O futuro não é só sobre ferramentas novas, mas sobre construir experiências melhores.
 
-## Cena 6 — Encerramento
+## Cena 6 - Encerramento
 
 **MAYA:** Esse foi o nosso episódio sobre o futuro do Frontend e a evolução do React. Esperamos que a conversa tenha mostrado como essa área vai muito além de criar interfaces bonitas.
 
@@ -86,7 +86,7 @@
 
 **ALEX:** Até o próximo episódio!
 
-**[VINHETA DE ENCERRAMENTO — trilha curta com fade-out]**
+**[VINHETA DE ENCERRAMENTO - trilha curta com fade-out]**
 
 ---
 
