@@ -1,4 +1,4 @@
-# Prompt de capa — Frontend em Evolução
+# Prompt de capa - Frontend em Evolução
 
 ## Conceito visual
 Capa editorial de podcast sobre o futuro do desenvolvimento Frontend e a evolução do React. Visual tecnológico, contemporâneo e profissional, com atmosfera de inovação e engenharia de software.
@@ -14,4 +14,4 @@ Professional editorial podcast cover art about the future of frontend web develo
 
 ## Texto para inserir na edição
 **Frontend em Evolução**  
-Episódio 01 — O futuro do Frontend e a evolução do React
+Episódio 01 - O futuro do Frontend e a evolução do React
